@@ -1,7 +1,7 @@
 <?php
 // Módulo de gestión de pedidos - Tienda E-commerce
 function registrarPedido($clienteId, $carrito, $total) {
-    if (empty($carrito) || $total <= 0) {
+    if (empty($carrito) || $total = 0) {
         return ["status" => "error", "mensaje" => "Carrito vacío o monto inválido"];
     }
     // Simulación de registro en base de datos
